@@ -2,7 +2,6 @@
 
 A full-stack healthcare platform where patients can discover doctors, book appointments and services, and send queries, while admins manage everything from a dedicated dashboard.
 
-
 ## Features
 **Patients**
 - Browse and discover doctors
@@ -36,47 +35,26 @@ Hospital-Management/
 
 ## Getting Started
 
-### Prerequisites
-- Node.js 18 or later
-- A MongoDB database (Atlas or local)
-- A Clerk account for authentication keys
-
-### 1. Clone
 ```bash
-git clone https://github.com/deepuu-git/Hospital-Management.git
-cd Hospital-Management
+cd backend
+npm install
+npm run dev
 ```
-
+### 1. Frontend
+```bash
+cd frontend
+npm install
+npm run dev
+```
 ### 2. Backend
 ```bash
 cd backend
 npm install
 npm run dev
 ```
-Create `backend/.env` (names may differ in your code, match them to what you use):
-```
-PORT=
-MONGODB_URI=
-CLERK_SECRET_KEY=
-```
-
-### 3. Frontend
-```bash
-cd frontend
-npm install
-npm run dev
-```
-Create `frontend/.env`:
-```
-VITE_CLERK_PUBLISHABLE_KEY=
-VITE_API_URL=
-```
-
-### 4. Admin panel
+### 3. Admin panel
 ```bash
 cd admin
 npm install
 npm run dev
 ```
-Create `admin/.env` with the same Clerk publishable key and API URL.
-
